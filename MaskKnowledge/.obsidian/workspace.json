@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "14e6893cf7346893",
+        "id": "efff4151b5fb3d47",
         "type": "tabs",
         "children": [
           {
-            "id": "0758b696ef5758f6",
+            "id": "9da52cf735a7935f",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "icon": "lucide-file",
+              "title": "新标签页"
             }
           }
         ]
@@ -200,9 +200,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0758b696ef5758f6",
+  "active": "53dd8fc1d46de400",
   "lastOpenFiles": [
     "KV与文档数据库.md",
+    "20-Wiki/03-经典算法/经典算法.md",
     "20-Wiki/01-计算机基础/计算机基础.md",
     "20-Wiki/Wiki-首页.md",
     "20-Wiki/02-编程语言/Go/01-Go语言基础与类型系统/Go Map.md",
@@ -236,7 +237,6 @@
     "20-Wiki/02-编程语言/Go/错误处理与资源管理",
     "编译原理.md",
     "操作系统.md",
-    "20-Wiki/10-工程能力与项目表达/工程能力与项目表达.md",
-    "20-Wiki/09-AI-Infra/AI Infra.md"
+    "20-Wiki/10-工程能力与项目表达/工程能力与项目表达.md"
   ]
 }

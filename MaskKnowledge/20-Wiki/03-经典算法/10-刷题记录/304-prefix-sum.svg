@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="562" viewBox="0 0 860 562" role="img" aria-labelledby="title description">
+<title id="title">第 304 题 · 二维前缀和</title>
+<desc id="description">查询原矩阵第 1 至 2 行、第 1 至 2 列。补零后的前缀表有四个标记，先取 54，再减 6 和 15，最后加回 1，得到 34。</desc>
+<style>text{font-family:system-ui,"PingFang SC","Hiragino Sans GB",sans-serif} .numbers{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="860" height="562" rx="20" fill="#f7f9fc"/>
+<text x="32" y="42" fill="#172b3c" font-size="26" font-weight="650" text-anchor="start">二维前缀和</text>
+<text x="828" y="41" fill="#42586e" font-size="18" font-weight="400" text-anchor="end" class="numbers">sumRegion(1, 1, 2, 2)</text>
+<rect x="32" y="62" width="384" height="234" rx="13" fill="#ffffff" stroke="#dce5ee"/>
+<rect x="444" y="62" width="384" height="234" rx="13" fill="#ffffff" stroke="#dce5ee"/>
+<text x="53" y="93" fill="#172b3c" font-size="18" font-weight="650" text-anchor="start">原矩阵</text>
+<text x="465" y="93" fill="#172b3c" font-size="18" font-weight="650" text-anchor="start">补零后的 sums</text>
+<text x="119.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<text x="158.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<text x="197.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<text x="236.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<text x="88" y="148.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="101" y="125" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="119.5" y="149.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="140" y="125" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="158.5" y="149.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="179" y="125" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="197.5" y="149.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="218" y="125" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="236.5" y="149.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">4</text>
+<text x="88" y="187.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="101" y="164" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="119.5" y="188.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">5</text>
+<rect x="140" y="164" width="37" height="37" rx="5" fill="#deecff" stroke="#82ade0"/>
+<text x="158.5" y="188.62" fill="#1b4e8c" font-size="18" font-weight="600" text-anchor="middle" class="numbers">6</text>
+<rect x="179" y="164" width="37" height="37" rx="5" fill="#deecff" stroke="#82ade0"/>
+<text x="197.5" y="188.62" fill="#1b4e8c" font-size="18" font-weight="600" text-anchor="middle" class="numbers">7</text>
+<rect x="218" y="164" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="236.5" y="188.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">8</text>
+<text x="88" y="226.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="101" y="203" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="119.5" y="227.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">9</text>
+<rect x="140" y="203" width="37" height="37" rx="5" fill="#deecff" stroke="#82ade0"/>
+<text x="158.5" y="227.62" fill="#1b4e8c" font-size="18" font-weight="600" text-anchor="middle" class="numbers">10</text>
+<rect x="179" y="203" width="37" height="37" rx="5" fill="#deecff" stroke="#82ade0"/>
+<text x="197.5" y="227.62" fill="#1b4e8c" font-size="18" font-weight="600" text-anchor="middle" class="numbers">11</text>
+<rect x="218" y="203" width="37" height="37" rx="5" fill="#eef2f6"/>
+<text x="236.5" y="227.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">12</text>
+<text x="527.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<text x="562.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<text x="597.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<text x="632.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<text x="667.5" y="116" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">4</text>
+<text x="498" y="146.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="511" y="125" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="527.5" y="147.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="546" y="125" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="562.5" y="147.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="581" y="125" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="597.5" y="147.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="616" y="125" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="632.5" y="147.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="651" y="125" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="667.5" y="147.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<text x="498" y="181.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="511" y="160" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="527.5" y="182.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="546" y="160" width="33" height="33" rx="5" fill="#dff4ed" stroke="#136751"/>
+<text x="562.5" y="182.62" fill="#136751" font-size="18" font-weight="600" text-anchor="middle" class="numbers">1</text>
+<rect x="581" y="160" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="597.5" y="182.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="616" y="160" width="33" height="33" rx="5" fill="#fff0d8" stroke="#99560b"/>
+<text x="632.5" y="182.62" fill="#99560b" font-size="18" font-weight="600" text-anchor="middle" class="numbers">6</text>
+<rect x="651" y="160" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="667.5" y="182.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">10</text>
+<text x="498" y="216.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="511" y="195" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="527.5" y="217.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="546" y="195" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="562.5" y="217.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">6</text>
+<rect x="581" y="195" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="597.5" y="217.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">14</text>
+<rect x="616" y="195" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="632.5" y="217.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">24</text>
+<rect x="651" y="195" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="667.5" y="217.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">36</text>
+<text x="498" y="251.5" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="511" y="230" width="33" height="33" rx="5" fill="#eae6fb"/>
+<text x="527.5" y="252.62" fill="#4a387d" font-size="18" font-weight="400" text-anchor="middle" class="numbers">0</text>
+<rect x="546" y="230" width="33" height="33" rx="5" fill="#fff0d8" stroke="#99560b"/>
+<text x="562.5" y="252.62" fill="#99560b" font-size="18" font-weight="600" text-anchor="middle" class="numbers">15</text>
+<rect x="581" y="230" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="597.5" y="252.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">33</text>
+<rect x="616" y="230" width="33" height="33" rx="5" fill="#dff4ed" stroke="#136751"/>
+<text x="632.5" y="252.62" fill="#136751" font-size="18" font-weight="600" text-anchor="middle" class="numbers">54</text>
+<rect x="651" y="230" width="33" height="33" rx="5" fill="#eef2f6"/>
+<text x="667.5" y="252.62" fill="#31485a" font-size="18" font-weight="400" text-anchor="middle" class="numbers">78</text>
+<rect x="100" y="264" width="12" height="12" rx="3" fill="#deecff" stroke="#82ade0"/>
+<text x="120" y="275" fill="#42586e" font-size="14" font-weight="400" text-anchor="start">查询区域</text>
+<rect x="704" y="130" width="12" height="12" rx="3" fill="#eae6fb"/>
+<text x="724" y="141" fill="#4a387d" font-size="14" font-weight="400" text-anchor="start">零边界</text>
+<text x="32" y="331" fill="#172b3c" font-size="20" font-weight="650" text-anchor="start">四个前缀矩形</text>
+<rect x="32" y="345" width="184" height="151" rx="12" fill="#ffffff" stroke="#dce5ee"/>
+<text x="48" y="372" fill="#172b3c" font-size="17" font-weight="600" text-anchor="start">取整块</text>
+<text x="200" y="372" fill="#136751" font-size="19" font-weight="650" text-anchor="end" class="numbers">+54</text>
+<rect x="71" y="383" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="83.5" y="400.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="98" y="383" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="110.5" y="400.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="125" y="383" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="137.5" y="400.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="152" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="164.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">4</text>
+<rect x="71" y="410" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="83.5" y="427.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">5</text>
+<rect x="98" y="410" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="110.5" y="427.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">6</text>
+<rect x="125" y="410" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="137.5" y="427.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">7</text>
+<rect x="152" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="164.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">8</text>
+<rect x="71" y="437" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="83.5" y="454.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">9</text>
+<rect x="98" y="437" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="110.5" y="454.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">10</text>
+<rect x="125" y="437" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="137.5" y="454.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">11</text>
+<rect x="152" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="164.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">12</text>
+<text x="124" y="485" fill="#42586e" font-size="15" font-weight="400" text-anchor="middle" class="numbers">sums[3][3]</text>
+<rect x="236" y="345" width="184" height="151" rx="12" fill="#ffffff" stroke="#dce5ee"/>
+<text x="252" y="372" fill="#172b3c" font-size="17" font-weight="600" text-anchor="start">减上方</text>
+<text x="404" y="372" fill="#99560b" font-size="19" font-weight="650" text-anchor="end" class="numbers">−6</text>
+<rect x="275" y="383" width="25" height="25" rx="5" fill="#fff0d8"/>
+<text x="287.5" y="400.26" fill="#99560b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="302" y="383" width="25" height="25" rx="5" fill="#fff0d8"/>
+<text x="314.5" y="400.26" fill="#99560b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="329" y="383" width="25" height="25" rx="5" fill="#fff0d8"/>
+<text x="341.5" y="400.26" fill="#99560b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="356" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="368.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">4</text>
+<rect x="275" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="287.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">5</text>
+<rect x="302" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="314.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">6</text>
+<rect x="329" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="341.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">7</text>
+<rect x="356" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="368.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">8</text>
+<rect x="275" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="287.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">9</text>
+<rect x="302" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="314.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">10</text>
+<rect x="329" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="341.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">11</text>
+<rect x="356" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="368.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">12</text>
+<text x="328" y="485" fill="#42586e" font-size="15" font-weight="400" text-anchor="middle" class="numbers">sums[1][3]</text>
+<rect x="440" y="345" width="184" height="151" rx="12" fill="#ffffff" stroke="#dce5ee"/>
+<text x="456" y="372" fill="#172b3c" font-size="17" font-weight="600" text-anchor="start">减左侧</text>
+<text x="608" y="372" fill="#99560b" font-size="19" font-weight="650" text-anchor="end" class="numbers">−15</text>
+<rect x="479" y="383" width="25" height="25" rx="5" fill="#fff0d8"/>
+<text x="491.5" y="400.26" fill="#99560b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="506" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="518.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="533" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="545.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="560" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="572.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">4</text>
+<rect x="479" y="410" width="25" height="25" rx="5" fill="#fff0d8"/>
+<text x="491.5" y="427.26" fill="#99560b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">5</text>
+<rect x="506" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="518.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">6</text>
+<rect x="533" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="545.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">7</text>
+<rect x="560" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="572.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">8</text>
+<rect x="479" y="437" width="25" height="25" rx="5" fill="#fff0d8"/>
+<text x="491.5" y="454.26" fill="#99560b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">9</text>
+<rect x="506" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="518.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">10</text>
+<rect x="533" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="545.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">11</text>
+<rect x="560" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="572.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">12</text>
+<text x="532" y="485" fill="#42586e" font-size="15" font-weight="400" text-anchor="middle" class="numbers">sums[3][1]</text>
+<rect x="644" y="345" width="184" height="151" rx="12" fill="#ffffff" stroke="#dce5ee"/>
+<text x="660" y="372" fill="#172b3c" font-size="17" font-weight="600" text-anchor="start">加回重叠</text>
+<text x="812" y="372" fill="#136751" font-size="19" font-weight="650" text-anchor="end" class="numbers">+1</text>
+<rect x="683" y="383" width="25" height="25" rx="5" fill="#dff4ed"/>
+<text x="695.5" y="400.26" fill="#136751" font-size="14" font-weight="400" text-anchor="middle" class="numbers">1</text>
+<rect x="710" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="722.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">2</text>
+<rect x="737" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="749.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">3</text>
+<rect x="764" y="383" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="776.5" y="400.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">4</text>
+<rect x="683" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="695.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">5</text>
+<rect x="710" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="722.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">6</text>
+<rect x="737" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="749.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">7</text>
+<rect x="764" y="410" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="776.5" y="427.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">8</text>
+<rect x="683" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="695.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">9</text>
+<rect x="710" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="722.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">10</text>
+<rect x="737" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="749.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">11</text>
+<rect x="764" y="437" width="25" height="25" rx="5" fill="#eef2f6"/>
+<text x="776.5" y="454.26" fill="#50677b" font-size="14" font-weight="400" text-anchor="middle" class="numbers">12</text>
+<text x="736" y="485" fill="#42586e" font-size="15" font-weight="400" text-anchor="middle" class="numbers">sums[1][1]</text>
+<text x="430" y="537" fill="#1b4e8c" font-size="26" font-weight="650" text-anchor="middle" class="numbers">54 − 6 − 15 + 1 = 34</text>
+</svg>

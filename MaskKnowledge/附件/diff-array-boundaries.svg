@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title description">
+<title id="title">差分数组的两处更新</title>
+<desc id="description">原数组为 2、5、5、8，原差分为 2、3、0、3。更新闭区间 1 到 2 时，在下标 1 加 4、在下标 3 减 4。差分变为 2、7、0、负 1，累加结果是 2、9、9、8。</desc>
+<style>text{font-family:system-ui,"PingFang SC","Hiragino Sans GB",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="760" height="430" rx="18" fill="#f5f8fc"/>
+<text x="28" y="44" fill="#203649" font-size="26" font-weight="650" text-anchor="start">给闭区间 [1, 2] 加 4</text>
+<rect x="28" y="66" width="704" height="301" rx="12" fill="#ffffff"/>
+<text x="49" y="98" fill="#546a7c" font-size="15" font-weight="400" text-anchor="start">下标</text>
+<text x="266" y="98" fill="#546a7c" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="390" y="98" fill="#546a7c" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<text x="514" y="98" fill="#546a7c" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<text x="638" y="98" fill="#546a7c" font-size="15" font-weight="400" text-anchor="middle">3</text>
+<text x="49" y="138" fill="#203649" font-size="18" font-weight="400" text-anchor="start">原数组</text>
+<rect x="218" y="111" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="266" y="138" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">2</text>
+<rect x="342" y="111" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="390" y="138" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">5</text>
+<rect x="466" y="111" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="514" y="138" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">5</text>
+<rect x="590" y="111" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="638" y="138" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">8</text>
+<text x="49" y="188" fill="#203649" font-size="18" font-weight="400" text-anchor="start">原差分</text>
+<rect x="218" y="161" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="266" y="188" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">2</text>
+<rect x="342" y="161" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="390" y="188" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<rect x="466" y="161" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="514" y="188" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<rect x="590" y="161" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="638" y="188" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<text x="49" y="238" fill="#203649" font-size="18" font-weight="600" text-anchor="start">本次差分变化</text>
+<rect x="218" y="211" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="266" y="238" fill="#203649" font-size="19" font-weight="600" text-anchor="middle">0</text>
+<rect x="342" y="211" width="96" height="41" rx="7" fill="#dff4ed"/>
+<text x="390" y="238" fill="#136751" font-size="19" font-weight="600" text-anchor="middle">+4</text>
+<rect x="466" y="211" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="514" y="238" fill="#203649" font-size="19" font-weight="600" text-anchor="middle">0</text>
+<rect x="590" y="211" width="96" height="41" rx="7" fill="#ffedd9"/>
+<text x="638" y="238" fill="#8d4b10" font-size="19" font-weight="600" text-anchor="middle">−4</text>
+<text x="49" y="288" fill="#203649" font-size="18" font-weight="400" text-anchor="start">新差分</text>
+<rect x="218" y="261" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="266" y="288" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">2</text>
+<rect x="342" y="261" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="390" y="288" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">7</text>
+<rect x="466" y="261" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="514" y="288" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<rect x="590" y="261" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="638" y="288" fill="#203649" font-size="19" font-weight="400" text-anchor="middle">−1</text>
+<text x="49" y="338" fill="#203649" font-size="18" font-weight="600" text-anchor="start">累加还原</text>
+<rect x="218" y="311" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="266" y="338" fill="#203649" font-size="19" font-weight="600" text-anchor="middle">2</text>
+<rect x="342" y="311" width="96" height="41" rx="7" fill="#dcecff"/>
+<text x="390" y="338" fill="#1c4e85" font-size="19" font-weight="600" text-anchor="middle">9</text>
+<rect x="466" y="311" width="96" height="41" rx="7" fill="#dcecff"/>
+<text x="514" y="338" fill="#1c4e85" font-size="19" font-weight="600" text-anchor="middle">9</text>
+<rect x="590" y="311" width="96" height="41" rx="7" fill="#edf2f7"/>
+<text x="638" y="338" fill="#203649" font-size="19" font-weight="600" text-anchor="middle">8</text>
+<rect x="49" y="391" width="12" height="12" rx="3" fill="#dff4ed"/>
+<text x="70" y="402" fill="#136751" font-size="16" font-weight="400" text-anchor="start">下标 1 开始加</text>
+<rect x="270" y="391" width="12" height="12" rx="3" fill="#ffedd9"/>
+<text x="291" y="402" fill="#8d4b10" font-size="16" font-weight="400" text-anchor="start">下标 3 抵消</text>
+<rect x="486" y="391" width="12" height="12" rx="3" fill="#dcecff"/>
+<text x="507" y="402" fill="#1c4e85" font-size="16" font-weight="400" text-anchor="start">只有下标 1、2 改值</text>
+</svg>
